@@ -1,36 +1,36 @@
-
+# Descrição
 
 Efetuar cancelamento de enturmação do aluno
 
-ATORES
+# PRÉ-CONDIÇÕES
 
-Secretária
-PRÉ-CONDIÇÕES
+1. Ter executado CDU Enturmar Aluno
 
-Ter executado CDU Enturmar Aluno
-FLUXO PRINCIPAL
+# FLUXO PRINCIPAL
 
-Usuário acessa o link "Alunos"
-Sistema mostra alunos já enturmados (Matrícula, Nome)
-Usuário clica no aluno que deseja o cancelamento da enturmação
-Sistema abre a tela com dados do Aluno
-Usuário clica no botão "Cancelar Enturmação"
-Sistema exibe mensagem de confirmação
-Usuário clica em "Confirmar"
-Sistema exibe mensagem "Enturmação cancelada com sucesso"
-FLUXOS ALTERNATIVOS
+1. Usuário acessa o link "Alunos"
+2. Sistema mostra alunos já enturmados (Matrícula, Nome)
+3. Usuário clica no aluno que deseja o cancelamento da enturmação
+4. Sistema abre a tela com dados do Aluno
+5. Usuário clica no botão "Cancelar Enturmação"
+6. Sistema exibe mensagem de confirmação
+7. Usuário clica em "Confirmar"
+8. Sistema exibe mensagem "Enturmação cancelada com sucesso"
 
-Alternativa ao passo 8 (RN1)
+# FLUXOS ALTERNATIVOS
 
-Usuário Clica em "Não confirmar"
-Sistema exibe mensagem "Enturmação não cancelada"
-{Passo 4}
-ESTRUTURA DE DADOS
+## Alternativa ao passo 8 (RN1)
 
-TRANSFERIR ALUNO
+1.Usuário Clica em "Não confirmar"
+2.Sistema exibe mensagem "Enturmação não cancelada"
+3.{Passo 4}
 
-Selecionar Aluno
-REGRAS DE NEGÓCIO
+# ESTRUTURA DE DADOS
 
-RN1 - Confirmar cancelamento
+## TRANSFERIR ALUNO
 
+1.Selecionar Aluno
+
+# REGRAS DE NEGÓCIO
+
+1.RN1 - Confirmar cancelamento
